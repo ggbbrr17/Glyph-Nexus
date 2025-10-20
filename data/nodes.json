@@ -1,0 +1,35 @@
+[
+  {
+    "id": "node-0001",
+    "type": "cognitive",
+    "symbol": "\u2206",
+    "data": {
+      "intent": "explore structure",
+      "context": "demo cluster 0",
+      "connections": [
+        "node-0002",
+        "node-0003"
+      ]
+    },
+    "meta": {
+      "created": 1739928014000,
+      "version": 1
+    }
+  },
+  {
+    "id": "node-0002",
+    "type": "cognitive",
+    "symbol": "\u29bf",
+    "data": {
+      "intent": "optimize flow",
+      "context": "demo cluster 0",
+      "connections": [
+        "node-0001"
+      ]
+    },
+    "meta": {
+      "created": 1739928014001,
+      "version": 1
+    }
+  }
+]
